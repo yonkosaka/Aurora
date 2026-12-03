@@ -6,6 +6,9 @@ APPLI utilisé par Kys et Matheo :
 FontForge
 Convertio.co
 
+K = langue fait par Kyks
+M = langue fait par Mathéo
+
 ---- Pour LES LANGUES ----
 
 PRIORITE : A faire en priorité
@@ -19,16 +22,16 @@ tt = 71
 -------------------------------
 Films/Séries : 8 P, 28 tt
 Game of Thrones : 2 P, 5 tt
-Haut Valyrien (PRIORITE)
+Haut Valyrien (PRIORITE) K
 Bas Valyrien
 Le Valyrien d’Astapor
 Le Valyrien de Meereen
-Le Dothraki (PRIORITE)
+Le Dothraki (PRIORITE) K
 
 Le Seigneur des Anneaux : 3 P, 12 tt
-Le Quenya (PRIORITE)
-Le Sindarin (PRIORITE)
-Le Khuzduz (PRIORITE)
+Le Quenya (PRIORITE) K
+Le Sindarin (PRIORITE) M
+Le Khuzduz (PRIORITE) M
 L’Adûnaïque
 Le Telerin
 Le Nandorin
@@ -40,13 +43,13 @@ Le Dalien
 Le Dunlendig
 
 Star Trek : 1 P, 3 tt
-Le Klingon (PRIORITE)
+Le Klingon (PRIORITE) M
 Le Vulcain
 Le Romulien
 
 Star Wars : 2 P, 5 tt
-Le Mando’a (PRIORITE)
-Le Huttese (PRIORITE)
+Le Mando’a (PRIORITE) K
+Le Huttese (PRIORITE) M
 L’Ewokese
 Le Jawaese
 Le Ghor
@@ -55,44 +58,44 @@ Le Ghor
 Jeux Vidéos : 16 P, 43 tt
 
 Skyrim : 1 P, 2 tt
-Le Draconien (PRIORITE)
+Le Draconien (PRIORITE) K
 L’Ancien Haut-Elfique
 
 Halo : 1 P, 1 tt
-Le Sangheili (PRIORITE)
+Le Sangheili (PRIORITE) M
 
 No man’s sky : 3 P, 3 tt
-Le Gek (PRIORITE)
-Le Vy’keen (PRIORITE)
-Le Korvax (PRIORITE)
+Le Gek (PRIORITE) M
+Le Vy’keen (PRIORITE) M
+Le Korvax (PRIORITE) M
 
 The Witcher : 2 P, 3 tt
-Hen Llinge (PRIORITE)
-Le Nilfgaardien (PRIORITE)
+Hen Llinge (PRIORITE) K
+Le Nilfgaardien (PRIORITE) K
 La Langue Commune
 
 World of Warcraft : 3 P, 11 tt
-Le Commun (PRIORITE)
+Le Commun (PRIORITE) M
 Le Darnassien
 Le Nain
 Le Gnome
-Le Draeneï (PRIORITE)
+Le Draeneï (PRIORITE) K
 Le Worgen
-L’Orc (PRIORITE)
+L’Orc (PRIORITE) M
 Le Zandali
 Le Taurahe
 Le Thalassien
 Le Gobelin
 
 Donjons & Dragons : 3 P, 16 tt
-Le Commun (PRIORITE)
+Le Commun (PRIORITE) M
 Le Nain
 L’Elfique
 Le Géant
 Le Gnome
 Le Gobelin
-Le Halfelin (PRIORITE)
-L’Orc (PRIORITE)
+Le Halfelin (PRIORITE) K
+L’Orc (PRIORITE) M
 L’Abyssal
 Le Celeste
 Le Draconique
@@ -103,12 +106,12 @@ Le Sylvestre
 Le Druidique
 
 Warhammer 40K : 3 P, 7 tt
-Haut Gothique (PRIORITE)
+Haut Gothique (PRIORITE) K
 Bas Gothique
-Cant Mechanicus (PRIORITE)
+Cant Mechanicus (PRIORITE) K
 T’au
 Nécrons
-Aeldari (PRIORITE
+Aeldari (PRIORITE) K
 Ork
 
 ---- Suite du Projet ----
